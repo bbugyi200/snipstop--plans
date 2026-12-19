@@ -65,3 +65,14 @@ provides the grammar and calls `compdef` when sourced.
   configures `chezmoi update -a --force` after commit. Distinguish the host apply from
   rollout to the Mac. Verify in a fresh Mac shell once synced, and report any pending
   sync or shell restart.
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact                   | Why                                                              | Uses |
+| -------- | -------------------------- | ---------------------------------------------------------------- | ---: |
+| cited-by | agent:bbugyi200.athena.1oj | prompt reference @plan:202612/fix_snipstop_completions.md        |    1 |
+| read-by  | agent:1oj--code            | Need the approved plan to implement the snipstop completions fix |    1 |
+
+<!-- sase:referenced-by:end -->
